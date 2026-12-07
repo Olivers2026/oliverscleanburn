@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://Olivers2026.github.io/oliverscleanburn/sitemap.xml
+Sitemap: https://oliverscleanburn.com/sitemap.xml
