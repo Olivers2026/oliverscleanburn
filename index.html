@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#17271f">
+<meta name="theme-color" content="#111315">
 
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 
 <!-- SEO Meta Tags -->
@@ -314,215 +315,260 @@
 <body>
 
 <header>
-  <div class="wrap nav">
-    <a href="#top" class="logo">
-      <svg class="flame" viewBox="0 0 24 24" fill="none"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z" fill="#D9822B"/></svg>
-      Oliver's <span>Clean Burn</span>
-    </a>
-    <nav><ul>
-      <li><a href="#accept">What We Accept</a></li>
-      <li><a href="#why">Why Air Curtain</a></li>
-      <li><a href="#location">Location &amp; Hours</a></li>
-      <li><a href="#haulers">Contractors</a></li>
-      <li><a href="#topsoil">Topsoil</a></li>
-      <li><a href="#quote">Get a Quote</a></li>
-    </ul></nav>
-    <a href="tel:+18436445500" class="btn btn-primary">Call (843) 644-5500</a>
-  </div>
+<div class="wrap nav">
+<a href="#top" class="logo" aria-label="Oliver's Clean Burn, home">
+<svg class="flame" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z" fill="#F07B1D"/></svg>
+<span class="lt"><small>Oliver's</small><b>Clean Burn</b></span>
+</a>
+<nav><ul>
+<li><a href="#accept">What We Accept</a></li>
+<li><a href="#topsoil">Topsoil</a></li>
+<li><a href="#why">Why Air Curtain</a></li>
+<li><a href="#location">Location &amp; Hours</a></li>
+<li><a href="#haulers">Contractors</a></li>
+<li><a href="#quote">Get a Quote</a></li>
+</ul></nav>
+<a href="tel:+18436445500" class="btn btn-primary">Call (843) 644-5500</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+</div>
+<div class="mobile-menu" id="mobile-menu">
+<ul>
+<li><a href="#accept">What We Accept</a></li>
+<li><a href="#topsoil">Topsoil</a></li>
+<li><a href="#why">Why Air Curtain</a></li>
+<li><a href="#location">Location &amp; Hours</a></li>
+<li><a href="#haulers">Contractors</a></li>
+<li><a href="#quote">Get a Quote</a></li>
+<li><a href="tel:+18436445500">Call (843) 644-5500</a></li>
+</ul>
+</div>
 </header>
 
 <section class="hero" id="top" data-section="hero">
-  <div class="wrap">
-    <div class="badge">SC DES Permitted Facility &middot; INCP-00021</div>
-    <h1>Clean wood debris disposal, <em>done right</em> in Beaufort, SC</h1>
-    <p>Oliver's Clean Burn LLC operates a state-permitted air curtain incinerator for trees, stumps, underbrush and yard debris. A fast, reliable drop-off for land-clearing crews, tree services, landscapers, developers and municipalities across the Lowcountry.</p>
-    <div class="cta-row">
-      <a href="#quote" class="btn btn-primary">Request a Quote</a>
-      <a href="#location" class="btn btn-ghost">Get Directions</a>
-    </div>
-    <div class="facts">
-      <div class="fact"><b>9,462 tons</b><small>of debris processed in FY2025</small></div>
-      <div class="fact"><b>State-permitted</b><small>SC DES facility INCP-00021</small></div>
-      <div class="fact"><b>Beaufort, SC</b><small>39 Schwartz Rd, 29906</small></div>
-    </div>
-  </div>
+<img class="hero-bg" src="https://paymegpt.com/objects/quick-uploads/649/9d586fa844c0e6f6.jpg" alt="Excavator with a grapple lifting brush and woody debris" fetchpriority="high">
+<div class="hero-shade" aria-hidden="true"></div>
+<div class="wrap hero-inner">
+<div class="badge">SC DES Permitted Facility &middot; INCP-00021</div>
+<h1><span class="l">Clean wood</span> <span class="l nw">debris disposal,</span> <em class="l">done right</em> <span class="l nw">in Beaufort, SC</span></h1>
+<p>Oliver's Clean Burn LLC operates a state-permitted air curtain incinerator for trees, stumps, underbrush and yard debris. A fast, reliable drop-off for land-clearing crews, tree services, landscapers, developers and municipalities across the Lowcountry.</p>
+<div class="cta-row">
+<a href="#quote" class="btn btn-primary btn-lg">Request a Quote</a>
+<a href="#topsoil" class="btn btn-ghost btn-lg">Topsoil</a>
+</div>
+</div>
+</section>
+
+<section class="trust" aria-label="Oliver's Clean Burn at a glance">
+<div class="wrap trust-grid three reveal">
+<div class="titem">
+<span class="ticon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h13V7H3zM16 10h4l2 3v4h-6"/><circle cx="7" cy="18" r="1.8"/><circle cx="18" cy="18" r="1.8"/></svg></span>
+<div><b>9,462 tons</b><small>of debris processed in FY2025</small></div>
+</div>
+<div class="titem">
+<span class="ticon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+<div><b>State-permitted</b><small>SC DES facility INCP-00021</small></div>
+</div>
+<div class="titem">
+<span class="ticon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+<div><b>Beaufort, SC</b><small>39 Schwartz Rd, 29906</small></div>
+</div>
+</div>
 </section>
 
 <section id="accept" data-section="accept">
-  <div class="wrap">
-    <div class="eyebrow">Materials</div>
-    <h2>What we accept &amp; what we don't</h2>
-    <p class="lead">We take clean, natural vegetative debris. Keeping loads clean keeps the burn clean, so please sort before you haul. Not sure about a load? Call us first.</p>
-    <div class="grid2">
-      <div class="card">
-        <h3>We accept</h3>
-        <ul class="list yes">
-          <li>Trees &amp; logs</li>
-          <li>Stumps</li>
-          <li>Underbrush &amp; brush</li>
-          <li>Yard debris (limbs, branches, clippings)</li>
-          <li><span class="ph">[Other accepted materials: confirm, e.g. land-clearing / storm debris, root balls]</span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>We do not accept</h3>
-        <ul class="list no">
-          <li><span class="ph">[Not-accepted list: confirm against permit]</span></li>
-          <li><span class="ph">[e.g. treated / painted lumber, construction &amp; demolition debris]</span></li>
-          <li><span class="ph">[e.g. household trash, tires, plastics, metal]</span></li>
-          <li><span class="ph">[Max dirt / soil on stumps: confirm]</span></li>
-        </ul>
-        <p class="note">Loads containing non-accepted material may be refused. <span class="ph">[Contamination / rejected-load policy: confirm]</span></p>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="eyebrow">Materials</div>
+<h2>What we accept &amp; what we don't</h2>
+<p class="lead">We take clean, natural vegetative debris. Keeping loads clean keeps the burn clean, so please sort before you haul. Not sure about a load? Call us first.</p>
+<div class="acc-grid reveal">
+<div class="acc">
+<h3>We accept</h3>
+<ul class="list yes">
+<li>Trees &amp; logs</li>
+<li>Stumps</li>
+<li>Underbrush &amp; brush</li>
+<li>Yard debris (limbs, branches, clippings)</li>
+</ul>
+</div>
+<div class="acc no-card">
+<h3>We do not accept</h3>
+<p class="callout">Not sure about a load? Call us at <a href="tel:+18436445500">(843) 644-5500</a> before you haul and we'll let you know.</p>
+<p class="note" style="margin-top:14px">Loads containing non-accepted material may be refused.</p>
+</div>
+</div>
+</div>
 </section>
 
-<section class="dark" id="why" data-section="why">
-  <div class="wrap">
-    <div class="eyebrow" style="color:#FFD9B0">The Technology</div>
-    <h2>Why an air curtain incinerator?</h2>
-    <p class="lead">An air curtain incinerator blows a high-velocity "curtain" of air across the top of a burn chamber. The air traps smoke and particles and feeds the fire extra oxygen, so wood burns hotter and cleaner than in an open pile.</p>
-    <div class="grid3">
-      <div class="feature"><div class="ic">01</div><h3>Cleaner burn</h3><p>Hotter, more complete combustion produces far less smoke than open-pile burning.</p></div>
-      <div class="feature"><div class="ic">02</div><h3>Permitted &amp; regulated</h3><p>We operate under a South Carolina DES permit (facility INCP-00021), so your debris goes to a regulated site.</p></div>
-      <div class="feature"><div class="ic">03</div><h3>Big volume reduction</h3><p>Bulky green waste is reduced to a small amount of ash instead of taking up landfill space.</p></div>
-    </div>
-  </div>
+<section id="topsoil" data-section="topsoil">
+<div class="wrap">
+<div class="eyebrow">Also Available</div>
+<h2>Organic topsoil, pickup or delivery</h2>
+<p class="lead">Oliver's Clean Burn sells organic topsoil for your next project, whether you're leveling land, improving your yard or tackling something bigger. Pick it up at our yard or have it delivered.</p>
+<div class="ts-grid reveal">
+<div class="ts">
+<h3>Great for</h3>
+<ul class="list yes">
+<li>Leveling and filling low spots</li>
+<li>Lawns, gardens and yard improvement</li>
+<li>Landscaping and larger site projects</li>
+</ul>
+</div>
+<div class="ts">
+<h3>Ordering</h3>
+<ul class="list yes">
+<li>Pick up at our yard, 39 Schwartz Rd, Mon–Fri 7:30 AM–5 PM</li>
+<li>Delivery available</li>
+<li>Call (843) 644-5500 for pricing and a delivery quote</li>
+</ul>
+<div class="btns">
+<a href="tel:+18436445500" class="btn btn-primary">Call (843) 644-5500 for a quote</a>
+</div>
+<p class="note" style="margin-top:16px">Or <a href="#quote" style="color:var(--orange-deep);font-weight:700">send a request</a> with how much you need and whether you'll pick it up or need delivery.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="why" data-section="why">
+<div class="wrap">
+<div class="eyebrow">The Technology</div>
+<h2>Why an air curtain incinerator?</h2>
+<p class="lead">An air curtain incinerator blows a high-velocity "curtain" of air across the top of a burn chamber. The air traps smoke and particles and feeds the fire extra oxygen, so wood burns hotter and cleaner than in an open pile.</p>
+<div class="feat3 reveal">
+<div class="feat"><span class="n">01</span><h3>Cleaner burn</h3><p>Hotter, more complete combustion produces far less smoke than open-pile burning.</p></div>
+<div class="feat"><span class="n">02</span><h3>Permitted &amp; regulated</h3><p>We operate under a South Carolina DES permit (facility INCP-00021), so your debris goes to a regulated site.</p></div>
+<div class="feat"><span class="n">03</span><h3>Big volume reduction</h3><p>Bulky green waste is reduced to a small amount of ash instead of taking up landfill space.</p></div>
+</div>
+</div>
 </section>
 
 <section id="location" data-section="location">
-  <div class="wrap">
-    <div class="eyebrow">Find Us</div>
-    <h2>Location, directions &amp; hours</h2>
-    <div class="grid2">
-      <div class="card info">
-        <dl>
-          <dt>Address</dt>
-          <dd>39 Schwartz Rd, Beaufort, SC 29906</dd>
-          <dt>Directions</dt>
-          <dd><a href="https://www.google.com/maps/dir/?api=1&destination=39+Schwartz+Rd,+Beaufort,+SC+29906" target="_blank" rel="noopener" style="color:var(--clay);font-weight:700">Open in Google Maps &rarr;</a><br><span class="ph">[Truck route / entrance directions: confirm]</span></dd>
-          <dt>Hours</dt>
-          <dd>
-            <table class="hours">
-              <tr><td>Monday – Friday</td><td>7:30 AM – 5 PM ET</td></tr>
-              <tr><td>Saturday</td><td>Closed</td></tr>
-              <tr><td>Sunday</td><td>Closed</td></tr>
-            </table>
-            <p class="note">Burning can be weather-dependent. <span class="ph">[Weather / burn-ban closure policy: confirm]</span></p>
-          </dd>
-          <dt>Phone</dt>
-          <dd><a href="tel:+18436445500" style="color:var(--clay);font-weight:700">(843) 644-5500</a></dd>
-        </dl>
-      </div>
-      <iframe class="map" title="Map to Oliver's Clean Burn" loading="lazy" src="https://maps.google.com/maps?q=39%20Schwartz%20Rd%2C%20Beaufort%2C%20SC%2029906&z=14&output=embed"></iframe>
-    </div>
-  </div>
+<div class="wrap">
+<div class="eyebrow">Find Us</div>
+<h2>Location, directions &amp; hours</h2>
+<div class="loc-grid reveal">
+<div class="loc">
+<dl>
+<dt>Address</dt>
+<dd>39 Schwartz Rd, Beaufort, SC 29906</dd>
+<dt>Directions</dt>
+<dd><a class="maplink" href="https://www.google.com/maps/dir/?api=1&destination=39+Schwartz+Rd,+Beaufort,+SC+29906" target="_blank" rel="noopener">Open in Google Maps &rarr;</a></dd>
+<dt>Hours</dt>
+<dd>
+<table class="hours">
+<tr><td>Monday – Friday</td><td>7:30 AM – 5 PM ET</td></tr>
+<tr><td>Saturday</td><td>Closed</td></tr>
+<tr><td>Sunday</td><td>Closed</td></tr>
+</table>
+<p class="note" style="margin-top:10px">Burning can be weather-dependent.</p>
+</dd>
+<dt>Phone</dt>
+<dd><a class="maplink" href="tel:+18436445500">(843) 644-5500</a></dd>
+</dl>
+</div>
+<iframe class="map" title="Map to Oliver's Clean Burn" loading="lazy" src="https://maps.google.com/maps?q=39%20Schwartz%20Rd%2C%20Beaufort%2C%20SC%2029906&z=14&output=embed"></iframe>
+</div>
+</div>
 </section>
 
-<section id="haulers" style="background:#EAE2D3" data-section="haulers">
-  <div class="wrap">
-    <div class="eyebrow">For Contractors &amp; Haulers</div>
-    <h2>Built for the pros who move debris</h2>
-    <p class="lead">Whether you're clearing a lot, running a tree crew, finishing a landscape job or managing municipal cleanup, we keep drop-off simple.</p>
-    <div class="who"><span>Land-clearing contractors</span><span>Tree services</span><span>Landscapers</span><span>Developers &amp; builders</span><span>Municipalities</span></div>
-    <div class="grid2">
-      <div class="card">
-        <h3>How drop-off works</h3>
-        <ol class="steps">
-          <li><b>Call or request a quote</b> so we know what you're bringing.</li>
-          <li><b>Sort your load</b>: clean vegetative debris only.</li>
-          <li><b>Haul to 39 Schwartz Rd</b> during open hours.</li>
-          <li><b>Unload</b> where our team directs you. <span class="ph">[Scale / load-check process: confirm]</span></li>
-        </ol>
-      </div>
-      <div class="card">
-        <h3>Pricing &amp; accounts</h3>
-        <ul class="list yes">
-          <li>Rates: <span class="ph">[Pricing per load / per ton / per yard: confirm]</span></li>
-          <li>Contractor accounts: <span class="ph">[Commercial accounts &amp; billing terms: confirm]</span></li>
-          <li>Payment: <span class="ph">[Accepted payment methods: confirm]</span></li>
-          <li>Vehicles: <span class="ph">[Truck / trailer types accepted, size limits: confirm]</span></li>
-          <li>Paperwork: <span class="ph">[Disposal tickets / receipts for municipal or project records: confirm]</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<section id="haulers" data-section="haulers">
+<div class="wrap">
+<div class="eyebrow">For Contractors &amp; Haulers</div>
+<h2>Built for the pros who move debris</h2>
+<p class="lead">Whether you're clearing a lot, running a tree crew, finishing a landscape job or managing municipal cleanup, we keep drop-off simple.</p>
+<div class="who"><span>Land-clearing contractors</span><span>Tree services</span><span>Landscapers</span><span>Developers &amp; builders</span><span>Municipalities</span></div>
+<div class="con-grid reveal">
+<div class="con">
+<h3>How drop-off works</h3>
+<ol class="steps">
+<li><b>Call or request a quote</b> so we know what you're bringing.</li>
+<li><b>Sort your load</b>: clean vegetative debris only.</li>
+<li><b>Haul to 39 Schwartz Rd</b> during open hours.</li>
+<li><b>Unload</b> where our team directs you.</li>
+</ol>
+</div>
+<div class="con">
+<h3>Pricing &amp; accounts</h3>
+<p>Call us or send a request and we'll follow up with pricing and drop-off details.</p>
+<a href="tel:+18436445500" class="big-tel">(843) 644-5500</a>
+<p style="margin-top:22px"><a href="#quote" class="btn btn-dark">Request a Quote</a></p>
+</div>
+</div>
+</div>
 </section>
-
-<!-- DRAFT: Organic topsoil section for Oliver's Clean Burn landing page (ID 9587, https://paymegpt.com/p/ifcFvAu). NOT PUBLISHED.
-     Placement: insert right after the closing </section> of id="haulers" and before <section data-section="sister">.
-     Optional nav link: add <li><a href="#topsoil">Topsoil</a></li> after the "Contractors" item in the header nav.
-     Uses only classes already defined on the page (eyebrow, lead, grid2, card, list yes, btn btn-primary, note, ph).
-     Yellow .ph spans are placeholders for facts Andrew must confirm; remove or fill before going live. -->
-<section id="topsoil" data-section="topsoil">
-  <div class="wrap">
-    <div class="eyebrow">Also Available</div>
-    <h2>Organic topsoil, pickup or delivery</h2>
-    <p class="lead">Oliver's Clean Burn sells organic topsoil for your next project, whether you're leveling land, improving your yard or tackling something bigger. Pick it up at our yard or have it delivered.</p>
-    <div class="grid2">
-      <div class="card">
-        <h3>Great for</h3>
-        <ul class="list yes">
-          <li>Leveling and filling low spots</li>
-          <li>Lawns, gardens and yard improvement</li>
-          <li>Landscaping and larger site projects</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Ordering</h3>
-        <ul class="list yes">
-          <li>Pick up at our yard, 39 Schwartz Rd, Mon–Fri 7:30 AM–5 PM</li>
-          <li>Delivery available</li>
-          <li>Call (843) 644-5500 for pricing and a delivery quote</li>
-        </ul>
-        <p style="margin-top:18px"><a href="tel:+18436445500" class="btn btn-primary">Call (843) 644-5500 for a quote</a></p>
-        <p class="note">Or <a href="#quote" style="color:var(--clay);font-weight:700">send a request</a> with how much you need and whether you'll pick it up or need delivery.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 
 <section data-section="sister">
-  <div class="wrap">
-    <div class="sister">
-      <div>
-        <div class="eyebrow" style="color:#FFD9B0">Sister Company</div>
-        <h2>Need the land cleared first?</h2>
-        <p>Our neighbor and sister company <b>Oliver's Bushhogging</b>, at 101 Schein Loop in Beaufort, handles land clearing, forestry mulching, bushhogging, excavation, site development and demolition. One family of companies, from clearing the lot to disposing of the debris.</p>
-      </div>
-      <div style="text-align:center"><a href="https://oliversbushhogging.com" target="_blank" rel="noopener" class="btn btn-primary">Visit Oliver's Bushhogging</a></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="sister reveal">
+<div>
+<div class="eyebrow">Sister Company</div>
+<h2>Need the land cleared first?</h2>
+<p>Our neighbor and sister company <b>Oliver's Bushhogging</b>, at 101 Schein Loop in Beaufort, handles land clearing, forestry mulching, bushhogging, excavation, site development and demolition. One family of companies, from clearing the lot to disposing of the debris.</p>
+</div>
+<div><a href="https://oliversbushhogging.com" target="_blank" rel="noopener" class="btn btn-primary">Visit Oliver's Bushhogging</a></div>
+</div>
+</div>
 </section>
 
 <section id="quote" data-section="quote">
-  <div class="wrap quote-wrap">
-    <div>
-      <div class="eyebrow">Get Started</div>
-      <h2>Request a quote or schedule a drop-off</h2>
-      <p class="lead">Tell us what you're hauling and roughly how many loads. We'll follow up with pricing and drop-off details.</p>
-      <div class="card contact-box" style="margin-top:28px">
-        <p><b>Call:</b> <a href="tel:+18436445500">(843) 644-5500</a></p>
-        <p><b>Email:</b> <a href="mailto:cleanburn01@icloud.com">cleanburn01@icloud.com</a></p>
-        <p><b>Address:</b> 39 Schwartz Rd, Beaufort, SC 29906</p>
-      </div>
-    </div>
-    <div class="card">
-      <script src="https://paymegpt.com/forms-embed.js" data-form="zo2pdaoe" data-theme="light" data-accent="#D9822B" data-bg="#ffffff" data-surface="#ffffff" data-text="#1F1C18" async></script>
-    </div>
-  </div>
+<div class="wrap quote-wrap reveal">
+<div>
+<div class="eyebrow">Get Started</div>
+<h2>Request a quote or schedule a drop-off</h2>
+<p class="lead">Tell us what you're hauling and roughly how many loads. We'll follow up with pricing and drop-off details.</p>
+<div class="card contact-box" style="margin-top:28px">
+<p><b>Call:</b> <a href="tel:+18436445500">(843) 644-5500</a></p>
+<p><b>Email:</b> <a href="mailto:cleanburn01@icloud.com">cleanburn01@icloud.com</a></p>
+<p><b>Address:</b> 39 Schwartz Rd, Beaufort, SC 29906</p>
+</div>
+</div>
+<div class="card">
+<script src="https://paymegpt.com/forms-embed.js" data-form="zo2pdaoe" data-theme="light" data-accent="#D9822B" data-bg="#ffffff" data-surface="#ffffff" data-text="#1F1C18" async></script>
+</div>
+</div>
+</section>
+
+<section class="final-cta" data-section="final-cta">
+<img class="final-bg" src="https://paymegpt.com/objects/quick-uploads/649/26603a7d49c2b8ae.jpg" alt="" aria-hidden="true" loading="lazy">
+<div class="wrap final-inner reveal">
+<div>
+<div class="eyebrow">Drop-off &amp; Topsoil</div>
+<h2>Clean wood debris disposal, <em>done right</em></h2>
+<p>Call us or request a quote and we'll follow up with pricing and drop-off details.</p>
+</div>
+<div class="cta-row">
+<a href="#quote" class="btn btn-dark btn-lg">Request a Quote</a>
+<a href="tel:+18436445500" class="btn btn-outline-dark btn-lg">Call (843) 644-5500</a>
+</div>
+</div>
 </section>
 
 <footer>
-  <div class="wrap row">
-    <div><b>Oliver's Clean Burn LLC</b><br>39 Schwartz Rd, Beaufort, SC 29906<br>SC DES permitted air curtain incinerator &middot; Facility INCP-00021</div>
-    <div><a href="tel:+18436445500">(843) 644-5500</a><br><a href="mailto:cleanburn01@icloud.com">cleanburn01@icloud.com</a><br>Sister company: <a href="https://oliversbushhogging.com" target="_blank" rel="noopener">Oliver's Bushhogging</a></div>
-    <div>&copy; 2026 Oliver's Clean Burn LLC</div>
-  </div>
+<div class="wrap row">
+<div><b>Oliver's Clean Burn LLC</b><br>39 Schwartz Rd, Beaufort, SC 29906<br>SC DES permitted air curtain incinerator &middot; Facility INCP-00021</div>
+<div><a href="tel:+18436445500">(843) 644-5500</a><br><a href="mailto:cleanburn01@icloud.com">cleanburn01@icloud.com</a><br>Sister company: <a href="https://oliversbushhogging.com" target="_blank" rel="noopener">Oliver's Bushhogging</a></div>
+<div>&copy; 2026 Oliver's Clean Burn LLC</div>
+</div>
 </footer>
 
-<a href="tel:+18436445500" class="btn btn-primary mobile-call">📞 Call (843) 644-5500</a>
+<a href="tel:+18436445500" class="btn btn-primary mobile-call">Call (843) 644-5500</a>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),m=document.getElementById('mobile-menu');
+  if(!b||!m)return;
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+})();
+</script>
 </body>
 </html>
